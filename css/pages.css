@@ -1,0 +1,421 @@
+/* ==========================================================================
+   PAGE-SPECIFIC LAYOUTS (PLAYFUL & FRIENDLY SPECIFICATION)
+   ========================================================================== */
+
+/* --- PLAYGROUND HERO --- */
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8rem 2rem 5rem;
+  background-color: var(--bg-primary);
+  border-bottom: 2px solid var(--border-color);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 5rem;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  position: relative;
+  z-index: 10;
+}
+
+.hero-illustration {
+  width: 100%;
+}
+
+.hero-bg-visual {
+  background-color: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: 2.5rem;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--flat-shadow);
+  transition: var(--transition-normal);
+}
+
+.hero-bg-visual:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 8px 8px 0px var(--border-color);
+}
+
+.hero-bg-visual svg {
+  width: 100%;
+  height: 100%;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  width: 100%;
+  text-align: left;
+}
+
+.hero-title {
+  font-size: 4.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+  max-width: 520px;
+  line-height: 1.7;
+  font-weight: 600;
+}
+
+.hero-ctas {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* --- LARGE INTRO STATEMENTS --- */
+.intro-statement {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.intro-text-large {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  color: var(--text-primary);
+}
+
+.intro-text-large span {
+  color: var(--accent-secondary);
+}
+
+/* --- FRIENDLY TEAM CARDS SPREADS --- */
+.team-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8rem;
+  margin-top: 5rem;
+}
+
+.member-block-editorial {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+.member-block-editorial.reverse {
+  grid-template-columns: 1.2fr 1fr;
+}
+
+.member-visual-wrapper {
+  background-color: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  position: relative;
+  box-shadow: var(--flat-shadow);
+  transition: var(--transition-normal);
+}
+
+.member-visual-wrapper:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 8px 8px 0px var(--border-color);
+}
+
+.member-visual-wrapper svg {
+  width: 75%;
+  height: 75%;
+}
+
+.member-meta-spread {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.member-tag {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: var(--accent-secondary);
+  font-weight: 700;
+  background-color: rgba(255, 107, 107, 0.08);
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  width: fit-content;
+  border: 1px solid rgba(255, 107, 107, 0.15);
+}
+
+.member-name {
+  font-size: 3.5rem;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.member-bio {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.member-links {
+  display: flex;
+  gap: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.member-links a {
+  color: var(--text-secondary);
+  font-weight: 700;
+  border-bottom: 2px solid transparent;
+}
+
+.member-links a:hover {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+/* --- TYPOGRAPHIC SYNERGY FORMULA LOCK --- */
+.synergy-section {
+  border-top: 2px solid var(--border-color);
+  padding-top: 6rem;
+  margin-top: 6rem;
+}
+
+.synergy-formula-lock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2rem;
+  padding: 5rem 2rem;
+  background-color: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  margin-top: 4rem;
+  box-shadow: var(--flat-shadow);
+}
+
+.synergy-row-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.synergy-part {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 160px;
+}
+
+.synergy-part span.label {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.synergy-part span.val {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.synergy-operator {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  font-style: italic;
+  color: var(--accent-secondary);
+  font-weight: 700;
+}
+
+.synergy-result {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  background-color: var(--accent-color);
+  border: 2px solid var(--border-color);
+  border-radius: 50px;
+  padding: 0.75rem 2.5rem;
+  box-shadow: 3px 3px 0px var(--border-color);
+}
+
+.current-chapter-block {
+  background-color: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  margin-top: 4rem;
+  box-shadow: var(--flat-shadow);
+  transition: var(--transition-normal);
+}
+
+.current-chapter-block:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 8px 8px 0px var(--border-color);
+  background-color: var(--bg-surface-hover);
+}
+
+.simulator-window:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 8px 8px 0px var(--border-color);
+}
+
+/* --- ROADMAP GRIDS --- */
+.roadmap-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.roadmap-item {
+  border: 2px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  background-color: var(--bg-primary);
+  padding: 3rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  box-shadow: var(--flat-shadow);
+  transition: var(--transition-normal);
+}
+
+.roadmap-item:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 8px 8px 0px var(--border-color);
+  background-color: var(--bg-surface);
+}
+
+.sprint-card {
+  background-color: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: 2.5rem 2rem;
+  box-shadow: var(--flat-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: var(--transition-normal);
+}
+
+.sprint-card:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 8px 8px 0px var(--border-color);
+  background-color: var(--bg-surface-hover);
+}
+
+.roadmap-item h3 {
+  font-size: 1.65rem;
+  letter-spacing: -0.01em;
+}
+
+.roadmap-item p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   RESPONSIVE STYLING FOR PAGES
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    text-align: center;
+  }
+  
+  .hero-illustration {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  
+  .hero-content {
+    align-items: center;
+    text-align: center;
+  }
+  
+  .hero-subtitle {
+    margin: 0 auto;
+  }
+  
+  .hero-ctas {
+    justify-content: center;
+  }
+  
+  .hero-title {
+    font-size: 3.5rem;
+  }
+  
+  .member-block-editorial, .member-block-editorial.reverse {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+  
+  .member-block-editorial .member-visual-wrapper {
+    grid-row: 1;
+  }
+  
+  .roadmap-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.75rem;
+  }
+  
+  .intro-text-large {
+    font-size: 1.75rem;
+    line-height: 1.4;
+  }
+  
+  .member-name {
+    font-size: 2.5rem;
+  }
+  
+  .synergy-row-wrap {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .synergy-operator {
+    transform: rotate(90deg);
+  }
+}

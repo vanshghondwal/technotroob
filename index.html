@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>TechnoTroob — Student AI/ML Builder Collective</title>
+  <meta name="description" content="TechnoTroob is a two-person student AI/ML team building functional models, packaging prototypes, and competing in sprints. 3rd Position in AI/ML at AAROH 2026.">
+  <meta name="keywords" content="TechnoTroob, AI, ML, AAROH 2026, CropShield AI, Vansh, Divyansh Attrey, student portfolio, design studio">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://technotroob.xyz/">
+  <meta property="og:title" content="TechnoTroob — Student AI/ML Builder Collective">
+  <meta property="og:description" content="TechnoTroob is a two-person student AI/ML team building functional models and competing in sprints. 3rd Position in AI/ML at AAROH 2026.">
+  <meta property="og:image" content="https://technotroob.xyz/assets/og-image.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  
+  <link rel="canonical" href="https://technotroob.xyz/">
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-box">
+      <div class="preloader-spinner"></div>
+      <span class="preloader-title">TechnoTroob</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" aria-label="Main Navigation">
+    <div class="navbar-container">
+      <a href="index.html" class="nav-brand" aria-label="TechnoTroob Home">
+        TechnoTroob
+      </a>
+      
+      <button class="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="team.html" class="nav-link">Team</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="journey.html" class="nav-link">Journey</a></li>
+        <li><a href="contact.html" class="nav-cta">Connect</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content">
+    
+    <!-- HERO SECTION -->
+    <header class="hero-section">
+      <div class="hero-grid">
+        
+        <!-- Hero content (Left column) -->
+        <div class="hero-content reveal active">
+          <span class="mono-label">TechnoTroob / AI + ML</span>
+          <h1 class="hero-title">
+            Two people.<br>
+            Real builds.<br>
+            <span class="highlight-amber" style="color: var(--accent-secondary);">One direction.</span>
+          </h1>
+          <p class="hero-subtitle">
+            TechnoTroob is a two-person student-led AI/ML team building ideas into projects and taking them into hackathons.
+          </p>
+          <div class="hero-ctas">
+            <a href="projects.html" class="btn btn-primary" aria-label="View projects index">Explore the work</a>
+            <a href="team.html" class="btn btn-secondary" aria-label="Meet team members">Meet the team</a>
+          </div>
+        </div>
+        
+        <!-- Graphic visual illustration (Right column) -->
+        <div class="hero-illustration reveal active">
+          <div class="hero-bg-visual">
+            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Rounded coordinate frame -->
+              <rect x="10" y="10" width="180" height="180" rx="20" stroke="var(--border-color)" stroke-width="2" fill="var(--bg-primary)"/>
+              
+              <!-- Soft guidelines -->
+              <line x1="10" y1="100" x2="190" y2="100" stroke="var(--border-color)" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <line x1="100" y1="10" x2="100" y2="190" stroke="var(--border-color)" stroke-width="1.5" stroke-dasharray="3 3"/>
+              
+              <!-- Bubbly nodes link map -->
+              <circle cx="100" cy="100" r="35" stroke="var(--border-color)" stroke-width="2"/>
+              <circle cx="100" cy="100" r="10" stroke="var(--border-color)" stroke-width="2" fill="var(--accent-color)"/>
+              
+              <!-- Soft link connections -->
+              <line x1="100" y1="100" x2="55" y2="55" stroke="var(--border-color)" stroke-width="2"/>
+              <line x1="100" y1="100" x2="145" y2="55" stroke="var(--border-color)" stroke-width="2"/>
+              <line x1="100" y1="100" x2="145" y2="145" stroke="var(--border-color)" stroke-width="2"/>
+              <line x1="100" y1="100" x2="55" y2="145" stroke="var(--border-color)" stroke-width="2"/>
+              
+              <circle cx="55" cy="55" r="8" stroke="var(--border-color)" stroke-width="2" fill="var(--accent-secondary)"/>
+              <circle cx="145" cy="55" r="8" stroke="var(--border-color)" stroke-width="2" fill="var(--bg-surface-hover)"/>
+              <circle cx="145" cy="145" r="8" stroke="var(--border-color)" stroke-width="2" fill="var(--accent-color)"/>
+              <circle cx="55" cy="145" r="8" stroke="var(--border-color)" stroke-width="2" fill="var(--bg-surface-hover)"/>
+              
+              <text x="100" y="160" fill="var(--text-muted)" font-family="var(--font-mono)" font-size="7" font-weight="600" text-anchor="middle">COORD_VECTOR_MAP</text>
+            </svg>
+          </div>
+          <span class="spread-caption">System Figure 01 / Pipeline Weights Map</span>
+        </div>
+        
+      </div>
+    </header>
+
+    <!-- IDENTITY FLOWCHART STATEMENT -->
+    <section class="reveal" style="border-bottom: 2px solid var(--border-color); background-color: var(--bg-surface);">
+      <div style="max-width: var(--max-width); margin: 0 auto; padding: 4rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+        <span style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; background-color: var(--bg-primary); border: 2px solid var(--border-color); padding: 0.5rem 1.5rem; border-radius: 40px; box-shadow: 2px 2px 0px var(--border-color);">IDEA</span>
+        <span style="color: var(--accent-secondary); font-size: 1.5rem; font-weight: 800;">&rarr;</span>
+        <span style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; background-color: var(--bg-primary); border: 2px solid var(--border-color); padding: 0.5rem 1.5rem; border-radius: 40px; box-shadow: 2px 2px 0px var(--border-color);">BUILD</span>
+        <span style="color: var(--accent-secondary); font-size: 1.5rem; font-weight: 800;">&rarr;</span>
+        <span style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; background-color: var(--bg-primary); border: 2px solid var(--border-color); padding: 0.5rem 1.5rem; border-radius: 40px; box-shadow: 2px 2px 0px var(--border-color);">PRESENT</span>
+        <span style="color: var(--accent-secondary); font-size: 1.5rem; font-weight: 800;">&rarr;</span>
+        <span style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; background-color: var(--bg-primary); border: 2px solid var(--border-color); padding: 0.5rem 1.5rem; border-radius: 40px; box-shadow: 2px 2px 0px var(--border-color);">COMPETE</span>
+        <span style="color: var(--accent-secondary); font-size: 1.5rem; font-weight: 800;">&rarr;</span>
+        <span style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; background-color: var(--bg-primary); border: 2px solid var(--border-color); padding: 0.5rem 1.5rem; border-radius: 40px; box-shadow: 2px 2px 0px var(--border-color);">LEARN</span>
+      </div>
+    </section>
+
+    <!-- THE TEAM DUO -->
+    <section class="container reveal">
+      <div class="page-header">
+        <span class="mono-label">02 / The Team</span>
+        <h2>The Core Duo</h2>
+        <p>Two complementary builder roles. We construct local ML pipeline logic and build responsive interface interactions in parallel.</p>
+      </div>
+      
+      <div class="team-grid" style="margin-top: 3rem;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; border-top: 2px solid var(--border-color); padding-top: 4rem;">
+          
+          <!-- Vansh -->
+          <article style="display: flex; flex-direction: column; gap: 1.5rem; background-color: var(--bg-surface); padding: 3rem 2.5rem; border: 2px solid var(--border-color); border-radius: var(--border-radius-lg); box-shadow: var(--flat-shadow);">
+            <span class="member-tag">01 / Developer</span>
+            <h3 style="font-size: 2.25rem; text-transform: uppercase;">Vansh</h3>
+            <p style="font-size: 1.05rem; line-height: 1.7; color: var(--text-secondary); font-weight: 600;">
+              "Turning ideas into working products." Responsible for model architecture files, training script configurations, pipeline construction, and backend environments.
+            </p>
+            <div style="font-family: var(--font-mono); font-size: 0.85rem; display: flex; gap: 1.5rem; margin-top: auto; padding-top: 1rem;">
+              <a href="https://github.com/vanshghondwal/" target="_blank" rel="noopener noreferrer" style="border-bottom: 2px solid var(--text-primary); font-weight: 700;">[GitHub]</a>
+              <a href="https://www.linkedin.com/in/vanshghondwal/" target="_blank" rel="noopener noreferrer" style="border-bottom: 2px solid var(--text-primary); font-weight: 700;">[LinkedIn]</a>
+            </div>
+          </article>
+          
+          <!-- Divyansh -->
+          <article style="display: flex; flex-direction: column; gap: 1.5rem; background-color: var(--bg-surface); padding: 3rem 2.5rem; border: 2px solid var(--border-color); border-radius: var(--border-radius-lg); box-shadow: var(--flat-shadow);">
+            <span class="member-tag">02 / Pitcher + Designer</span>
+            <h3 style="font-size: 2.25rem; text-transform: uppercase;">Divyansh Attrey</h3>
+            <p style="font-size: 1.05rem; line-height: 1.7; color: var(--text-secondary); font-weight: 600;">
+              "Shaping ideas visually and communicating them effectively." Responsible for styling systems, UI workflows, presentation guidelines, mockups, and client stories.
+            </p>
+            <div style="font-family: var(--font-mono); font-size: 0.85rem; display: flex; gap: 1.5rem; margin-top: auto; padding-top: 1rem;">
+              <a href="https://github.com/divyanshattrey/" target="_blank" rel="noopener noreferrer" style="border-bottom: 2px solid var(--text-primary); font-weight: 700;">[GitHub]</a>
+              <a href="https://www.linkedin.com/in/divyanshattrey/" target="_blank" rel="noopener noreferrer" style="border-bottom: 2px solid var(--text-primary); font-weight: 700;">[LinkedIn]</a>
+            </div>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- METHODOLOGY / HOW WE SPRINT -->
+    <section class="container reveal" style="border-top: 2px solid var(--border-color);">
+      <div class="page-header">
+        <span class="mono-label">03 / Methodology</span>
+        <h2>How We Sprint</h2>
+        <p>A fast-paced methodology crafted for high-stakes competition and experimental builds.</p>
+      </div>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 3rem;">
+        
+        <div class="sprint-card">
+          <span class="num-label">01 / Idea</span>
+          <h3 style="font-size: 1.35rem; text-transform: uppercase;">Target Problems</h3>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
+            We identify practical agricultural or automation issues that require localized AI/ML processing to solve.
+          </p>
+        </div>
+        
+        <div class="sprint-card">
+          <span class="num-label">02 / Build</span>
+          <h3 style="font-size: 1.35rem; text-transform: uppercase;">Write Code</h3>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
+            We assemble data structures, train local convolutional weights, and compile lightweight Python classification scripts.
+          </p>
+        </div>
+        
+        <div class="sprint-card">
+          <span class="num-label">03 / Present</span>
+          <h3 style="font-size: 1.35rem; text-transform: uppercase;">Interface Mockups</h3>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
+            We wrap model pipelines in clean, responsive web layouts so users can verify predictions in real-time.
+          </p>
+        </div>
+        
+        <div class="sprint-card">
+          <span class="num-label">04 / Compete</span>
+          <h3 style="font-size: 1.35rem; text-transform: uppercase;">Hackathon Sprints</h3>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
+            We enter hackathons. Strict 48-hour sprints force us to keep model setups lean and optimize execution speeds.
+          </p>
+        </div>
+        
+        <div class="sprint-card">
+          <span class="num-label">05 / Learn</span>
+          <h3 style="font-size: 1.35rem; text-transform: uppercase;">Code Analysis</h3>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
+            We analyze jury critiques and user interaction logs to upgrade our pipeline libraries for the next build.
+          </p>
+        </div>
+
+        <div class="sprint-card">
+          <span class="num-label">06 / Iterate</span>
+          <h3 style="font-size: 1.35rem; text-transform: uppercase;">Code Iteration</h3>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
+            We reuse insights from prior sprints to optimize data pipelines, packaging improved code frameworks for upcoming events.
+          </p>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- FIRST WIN SECTION -->
+    <section class="container reveal" style="border-top: 2px solid var(--border-color);">
+      <div class="page-header">
+        <span class="mono-label">04 / What We Built</span>
+        <h2>First Hackathon, First Win</h2>
+      </div>
+      
+      <div class="editorial-spread" style="margin-top: 2rem;">
+        
+        <div class="spread-image-wrapper">
+          <div class="spread-image-canvas">
+            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M100 20 C60 60 50 130 100 170 C150 130 140 60 100 20 Z" fill="none" stroke="var(--border-color)" stroke-width="2"/>
+              <line x1="100" y1="20" x2="100" y2="170" stroke="var(--accent-secondary)" stroke-width="2"/>
+              <path d="M100 60 C115 70 125 75 130 85" fill="none" stroke="var(--border-color)" stroke-width="2"/>
+              
+              <circle cx="100" cy="90" r="6" fill="var(--accent-color)" stroke="var(--border-color)" stroke-width="1.5"/>
+              <line x1="40" y1="90" x2="160" y2="90" stroke="var(--border-color)" stroke-width="2" stroke-dasharray="3 3"/>
+              
+              <text x="100" y="190" fill="var(--text-muted)" font-family="var(--font-mono)" font-size="8" font-weight="600" text-anchor="middle">LEAF_DIAGNOSTICS_01</text>
+            </svg>
+          </div>
+          <span class="spread-caption">System Figure 02 / CropShield Edge Scanner Mechanism</span>
+        </div>
+        
+        <div class="spread-content">
+          <div class="spread-meta">
+            <span class="badge badge-winner">AAROH 2026 / 3rd in AI/ML</span>
+            <span class="badge">01 / Projects</span>
+          </div>
+          <h3 class="spread-title" style="font-size: 2.5rem;">CropShield AI</h3>
+          <p class="spread-desc">
+            We built CropShield AI during our debut sprint at the AAROH 2026 hackathon. The system operates as a lightweight computer vision script designed to diagnose agricultural anomalies locally on edge setups, achieving 3rd position in AI/ML.
+          </p>
+          <p class="spread-desc" style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
+            Rather than relying on high-bandwidth remote APIs, CropShield runs inference locally. This makes diagnostic reports instant and accessible even on farm sites without cellular networks.
+          </p>
+          <div class="details-table">
+            <div class="details-row">
+              <span class="details-label">Win Venue</span>
+              <span class="details-value">AAROH 2026</span>
+            </div>
+            <div class="details-row">
+              <span class="details-label">Build Type</span>
+              <span class="details-value">Computer Vision Model</span>
+            </div>
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="projects.html" class="btn-text">Read the Full Build Story <span>&rarr;</span></a>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- 05 / THE STACK -->
+    <section class="container reveal" style="border-top: 2px solid var(--border-color);">
+      <div class="page-header">
+        <span class="mono-label">05 / Core Toolchain</span>
+        <h2>The Stack</h2>
+        <p>The languages, libraries, and design systems we package to compile functional model setups.</p>
+      </div>
+      
+      <div style="display: flex; gap: 1.5rem; flex-wrap: wrap; justify-content: center; margin-top: 3rem; max-width: 900px; margin-left: auto; margin-right: auto;">
+        <span class="badge sprint-card" style="padding: 1rem 2rem; font-size: 0.95rem; font-weight: 700; flex-direction: row; align-items: center; gap: 0.75rem;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent-secondary);"></span> Python
+        </span>
+        <span class="badge sprint-card" style="padding: 1rem 2rem; font-size: 0.95rem; font-weight: 700; flex-direction: row; align-items: center; gap: 0.75rem;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent-color);"></span> PyTorch
+        </span>
+        <span class="badge sprint-card" style="padding: 1rem 2rem; font-size: 0.95rem; font-weight: 700; flex-direction: row; align-items: center; gap: 0.75rem;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent-secondary);"></span> TensorFlow
+        </span>
+        <span class="badge sprint-card" style="padding: 1rem 2rem; font-size: 0.95rem; font-weight: 700; flex-direction: row; align-items: center; gap: 0.75rem;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent-color);"></span> OpenCV
+        </span>
+        <span class="badge sprint-card" style="padding: 1rem 2rem; font-size: 0.95rem; font-weight: 700; flex-direction: row; align-items: center; gap: 0.75rem;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent-secondary);"></span> NumPy
+        </span>
+        <span class="badge sprint-card" style="padding: 1rem 2rem; font-size: 0.95rem; font-weight: 700; flex-direction: row; align-items: center; gap: 0.75rem;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent-color);"></span> Next.js
+        </span>
+        <span class="badge sprint-card" style="padding: 1rem 2rem; font-size: 0.95rem; font-weight: 700; flex-direction: row; align-items: center; gap: 0.75rem;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent-secondary);"></span> JavaScript
+        </span>
+        <span class="badge sprint-card" style="padding: 1rem 2rem; font-size: 0.95rem; font-weight: 700; flex-direction: row; align-items: center; gap: 0.75rem;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent-color);"></span> HTML5 / CSS3
+        </span>
+        <span class="badge sprint-card" style="padding: 1rem 2rem; font-size: 0.95rem; font-weight: 700; flex-direction: row; align-items: center; gap: 0.75rem;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent-secondary);"></span> Tailwind CSS
+        </span>
+        <span class="badge sprint-card" style="padding: 1rem 2rem; font-size: 0.95rem; font-weight: 700; flex-direction: row; align-items: center; gap: 0.75rem;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent-color);"></span> React Native
+        </span>
+        <span class="badge sprint-card" style="padding: 1rem 2rem; font-size: 0.95rem; font-weight: 700; flex-direction: row; align-items: center; gap: 0.75rem;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent-secondary);"></span> Flutter
+        </span>
+        <span class="badge sprint-card" style="padding: 1rem 2rem; font-size: 0.95rem; font-weight: 700; flex-direction: row; align-items: center; gap: 0.75rem;">
+          <span style="width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent-color);"></span> Git & GitHub
+        </span>
+      </div>
+    </section>
+
+    <!-- CURRENT CHAPTER -->
+    <section class="container reveal current-chapter-block">
+      <div style="max-width: 800px; margin: 0 auto; text-align: center; padding: 4rem 2rem;">
+        <span class="mono-label" style="margin-bottom: 1.5rem; display: block;">06 / Current Chapter</span>
+        <h2 style="font-size: 2.75rem; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; text-transform: uppercase;">
+          The story doesn't end<br>
+          <span class="highlight-amber" style="color: var(--accent-secondary);">with the win.</span>
+        </h2>
+        <p style="max-width: 580px; margin: 0 auto; color: var(--text-secondary); font-size: 1.05rem; font-weight: 600;">
+          Winning AAROH 2026 proved our builder approach. We are currently in a study and preparation cycle, optimizing data preprocessing pipelines for our next competition sprint.
+        </p>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="container reveal" style="border-top: 2px solid var(--border-color); text-align: center; padding: 8rem 2rem;">
+      <span class="mono-label" style="margin-bottom: 1.5rem; display: block;">07 / What's Next</span>
+      <h2 style="font-size: 3.5rem; letter-spacing: -0.02em; margin-bottom: 2.5rem; text-transform: uppercase;">
+        Let's see what<br>
+        <span class="highlight-coral" style="color: var(--accent-color);">comes next.</span>
+      </h2>
+      <div class="hero-ctas" style="justify-content: center;">
+        <a href="about.html" class="btn btn-primary">Explore TechnoTroob</a>
+        <a href="contact.html" class="btn btn-secondary">Get in touch</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3>TechnoTroob</h3>
+        <p>A two-person student-led AI/ML team building functional models, packaging prototypes, and learning through competition.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="journey.html">Journey</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Get In Touch</h4>
+        <p>Official Email:</p>
+        <p><a href="https://mail.google.com/mail/?view=cm&fs=1&to=technotroob@gmail.com" target="_blank" rel="noopener noreferrer">technotroob@gmail.com</a></p>
+        <p style="margin-top: 1rem;">Domain:</p>
+        <p><a href="https://technotroob.xyz">technotroob.xyz</a></p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 TechnoTroob. Built for AI/ML exploration and story documentation.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/technotroob/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=technotroob@gmail.com" target="_blank" rel="noopener noreferrer">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
