@@ -421,7 +421,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 992px) {
+  .navbar {
+    height: 72px !important;
+  }
+  
   .navbar-container {
     padding: 0 1.5rem;
   }
@@ -432,10 +436,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   
   .nav-menu {
     position: fixed;
-    top: 90px;
+    top: 72px;
     left: 0;
     width: 100%;
-    height: calc(100vh - 90px);
+    height: calc(100vh - 72px);
     background-color: var(--bg-primary);
     border-top: 2px solid var(--border-color);
     flex-direction: column;
@@ -467,7 +471,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .hamburger.open .hamburger-line:nth-child(3) {
     transform: translateY(-7px) rotate(-45deg);
   }
-  
+}
+
+@media (max-width: 768px) {
   .footer-container {
     grid-template-columns: 1fr;
     gap: 2.5rem;

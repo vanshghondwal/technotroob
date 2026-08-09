@@ -288,6 +288,14 @@
   background-color: var(--bg-surface-hover);
 }
 
+.team-grid-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  border-top: 2px solid var(--border-color);
+  padding-top: 4rem;
+}
+
 .simulator-window:hover {
   transform: translate(-4px, -4px);
   box-shadow: 8px 8px 0px var(--border-color);
@@ -382,40 +390,104 @@
   }
   
   .member-block-editorial, .member-block-editorial.reverse {
-    grid-template-columns: 1fr;
-    gap: 3.5rem;
-  }
-  
-  .member-block-editorial .member-visual-wrapper {
-    grid-row: 1;
-  }
-  
-  .roadmap-grid {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-}
+     grid-template-columns: 1fr;
+     gap: 3.5rem;
+   }
+   
+   .member-block-editorial .member-visual-wrapper {
+     grid-row: 1;
+   }
+   
+   .roadmap-grid {
+     grid-template-columns: 1fr;
+     gap: 2rem;
+   }
+   
+   .contact-grid {
+     grid-template-columns: 1fr;
+     gap: 3rem;
+   }
+ }
 
-@media (max-width: 768px) {
-  .hero-title {
-    font-size: 2.75rem;
-  }
-  
-  .intro-text-large {
-    font-size: 1.75rem;
-    line-height: 1.4;
-  }
-  
-  .member-name {
-    font-size: 2.5rem;
-  }
-  
-  .synergy-row-wrap {
-    flex-direction: column;
-    gap: 1.5rem;
-  }
-  
-  .synergy-operator {
-    transform: rotate(90deg);
-  }
-}
+ .sprint-grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+   gap: 2rem;
+   margin-top: 3rem;
+ }
+
+  @media (max-width: 768px) {
+    .team-grid-cards {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+    
+    .sprint-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .page-header {
+     margin-bottom: 2.5rem;
+   }
+   
+   .hero-title {
+     font-size: 2.5rem;
+   }
+   
+   .intro-text-large {
+     font-size: 1.75rem;
+     line-height: 1.4;
+   }
+   
+   .member-name {
+     font-size: 2.25rem;
+   }
+   
+   .member-visual-wrapper {
+     padding: 1.5rem;
+   }
+   
+   .synergy-row-wrap {
+     flex-direction: column;
+     gap: 1.5rem;
+   }
+   
+   .synergy-operator {
+     transform: rotate(90deg);
+   }
+   
+   .synergy-result {
+     font-size: 1.5rem;
+     padding: 0.6rem 1.75rem;
+     box-shadow: 2px 2px 0px var(--border-color);
+   }
+ }
+
+ @media (max-width: 480px) {
+   .hero-title {
+     font-size: 2.1rem;
+   }
+   
+   .hero-ctas {
+     flex-direction: column;
+     width: 100%;
+     gap: 1rem;
+   }
+   
+   .hero-ctas .btn {
+     width: 100%;
+     justify-content: center;
+   }
+   
+   .sprint-card {
+     padding: 1.75rem 1.5rem;
+   }
+   
+   .roadmap-item {
+     padding: 2rem 1.5rem;
+   }
+   
+   .details-row {
+     padding: 1rem 1.25rem;
+   }
+ }
