@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="google-site-verification" content="l-vbK2o44n1iUvFKPSyRjICSCz9oSHM61lAtB4QOZng" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
@@ -41,6 +40,7 @@
       </a>
       
       <button class="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger-line"></span>
         <span class="hamburger-line"></span>
         <span class="hamburger-line"></span>
       </button>
@@ -84,28 +84,19 @@
         <div class="hero-illustration reveal active">
           <div class="hero-bg-visual">
             <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <!-- Rounded coordinate frame -->
               <rect x="10" y="10" width="180" height="180" rx="20" stroke="var(--border-color)" stroke-width="2" fill="var(--bg-primary)"/>
-              
-              <!-- Soft guidelines -->
               <line x1="10" y1="100" x2="190" y2="100" stroke="var(--border-color)" stroke-width="1.5" stroke-dasharray="3 3"/>
               <line x1="100" y1="10" x2="100" y2="190" stroke="var(--border-color)" stroke-width="1.5" stroke-dasharray="3 3"/>
-              
-              <!-- Bubbly nodes link map -->
               <circle cx="100" cy="100" r="35" stroke="var(--border-color)" stroke-width="2"/>
               <circle cx="100" cy="100" r="10" stroke="var(--border-color)" stroke-width="2" fill="var(--accent-color)"/>
-              
-              <!-- Soft link connections -->
               <line x1="100" y1="100" x2="55" y2="55" stroke="var(--border-color)" stroke-width="2"/>
               <line x1="100" y1="100" x2="145" y2="55" stroke="var(--border-color)" stroke-width="2"/>
               <line x1="100" y1="100" x2="145" y2="145" stroke="var(--border-color)" stroke-width="2"/>
               <line x1="100" y1="100" x2="55" y2="145" stroke="var(--border-color)" stroke-width="2"/>
-              
               <circle cx="55" cy="55" r="8" stroke="var(--border-color)" stroke-width="2" fill="var(--accent-secondary)"/>
               <circle cx="145" cy="55" r="8" stroke="var(--border-color)" stroke-width="2" fill="var(--bg-surface-hover)"/>
               <circle cx="145" cy="145" r="8" stroke="var(--border-color)" stroke-width="2" fill="var(--accent-color)"/>
               <circle cx="55" cy="145" r="8" stroke="var(--border-color)" stroke-width="2" fill="var(--bg-surface-hover)"/>
-              
               <text x="100" y="160" fill="var(--text-muted)" font-family="var(--font-mono)" font-size="7" font-weight="600" text-anchor="middle">COORD_VECTOR_MAP</text>
             </svg>
           </div>
@@ -143,6 +134,7 @@
           
           <!-- Vansh -->
           <article style="display: flex; flex-direction: column; gap: 1.5rem; background-color: var(--bg-surface); padding: 3rem 2.5rem; border: 2px solid var(--border-color); border-radius: var(--border-radius-lg); box-shadow: var(--flat-shadow);">
+            <img src="assets/vansh.jpg" alt="Vansh — Founder, TechnoTroob" style="width: 220px; height: 220px; align-self: center; object-fit: contain; object-position: center; border-radius: 50%; border: 2px solid var(--border-color); image-rendering: pixelated; background-color: var(--bg-primary);">
             <span class="member-tag">01 / Founder</span>
             <h3 style="font-size: 2.25rem; text-transform: uppercase;">Vansh</h3>
             <p style="font-size: 1.05rem; line-height: 1.7; color: var(--text-secondary); font-weight: 600;">
@@ -156,6 +148,7 @@
           
           <!-- Divyansh -->
           <article style="display: flex; flex-direction: column; gap: 1.5rem; background-color: var(--bg-surface); padding: 3rem 2.5rem; border: 2px solid var(--border-color); border-radius: var(--border-radius-lg); box-shadow: var(--flat-shadow);">
+            <img src="assets/divyansh.jpg" alt="Divyansh Attrey — CEO, TechnoTroob" style="width: 220px; height: 220px; align-self: center; object-fit: contain; object-position: center; border-radius: 50%; border: 2px solid var(--border-color); background-color: var(--bg-primary);">
             <span class="member-tag">02 / CEO</span>
             <h3 style="font-size: 2.25rem; text-transform: uppercase;">Divyansh Attrey</h3>
             <p style="font-size: 1.05rem; line-height: 1.7; color: var(--text-secondary); font-weight: 600;">
@@ -180,55 +173,36 @@
       </div>
       
       <div class="sprint-grid">
-        
         <div class="sprint-card">
           <span class="num-label">01 / Idea</span>
           <h3 style="font-size: 1.35rem; text-transform: uppercase;">Target Problems</h3>
-          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
-            We identify practical agricultural or automation issues that require localized AI/ML processing to solve.
-          </p>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">We identify practical agricultural or automation issues that require localized AI/ML processing to solve.</p>
         </div>
-        
         <div class="sprint-card">
           <span class="num-label">02 / Build</span>
           <h3 style="font-size: 1.35rem; text-transform: uppercase;">Write Code</h3>
-          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
-            We assemble data structures, train local convolutional weights, and compile lightweight Python classification scripts.
-          </p>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">We assemble data structures, train local convolutional weights, and compile lightweight Python classification scripts.</p>
         </div>
-        
         <div class="sprint-card">
           <span class="num-label">03 / Present</span>
           <h3 style="font-size: 1.35rem; text-transform: uppercase;">Interface Mockups</h3>
-          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
-            We wrap model pipelines in clean, responsive web layouts so users can verify predictions in real-time.
-          </p>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">We wrap model pipelines in clean, responsive web layouts so users can verify predictions in real-time.</p>
         </div>
-        
         <div class="sprint-card">
           <span class="num-label">04 / Compete</span>
           <h3 style="font-size: 1.35rem; text-transform: uppercase;">Hackathon Sprints</h3>
-          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
-            We enter hackathons. Strict 48-hour sprints force us to keep model setups lean and optimize execution speeds.
-          </p>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">We enter hackathons. Strict 48-hour sprints force us to keep model setups lean and optimize execution speeds.</p>
         </div>
-        
         <div class="sprint-card">
           <span class="num-label">05 / Learn</span>
           <h3 style="font-size: 1.35rem; text-transform: uppercase;">Code Analysis</h3>
-          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
-            We analyze jury critiques and user interaction logs to upgrade our pipeline libraries for the next build.
-          </p>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">We analyze jury critiques and user interaction logs to upgrade our pipeline libraries for the next build.</p>
         </div>
-
         <div class="sprint-card">
           <span class="num-label">06 / Iterate</span>
           <h3 style="font-size: 1.35rem; text-transform: uppercase;">Code Iteration</h3>
-          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">
-            We reuse insights from prior sprints to optimize data pipelines, packaging improved code frameworks for upcoming events.
-          </p>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); font-weight: 600;">We reuse insights from prior sprints to optimize data pipelines, packaging improved code frameworks for upcoming events.</p>
         </div>
-        
       </div>
     </section>
 
@@ -247,10 +221,8 @@
               <path d="M100 20 C60 60 50 130 100 170 C150 130 140 60 100 20 Z" fill="none" stroke="var(--border-color)" stroke-width="2"/>
               <line x1="100" y1="20" x2="100" y2="170" stroke="var(--accent-secondary)" stroke-width="2"/>
               <path d="M100 60 C115 70 125 75 130 85" fill="none" stroke="var(--border-color)" stroke-width="2"/>
-              
               <circle cx="100" cy="90" r="6" fill="var(--accent-color)" stroke="var(--border-color)" stroke-width="1.5"/>
               <line x1="40" y1="90" x2="160" y2="90" stroke="var(--border-color)" stroke-width="2" stroke-dasharray="3 3"/>
-              
               <text x="100" y="190" fill="var(--text-muted)" font-family="var(--font-mono)" font-size="8" font-weight="600" text-anchor="middle">LEAF_DIAGNOSTICS_01</text>
             </svg>
           </div>
@@ -350,11 +322,12 @@
       <div class="footer-links">
         <h4>Navigation</h4>
         <ul>
+          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="team.html">Team</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="journey.html">Journey</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Connect</a></li>
         </ul>
       </div>
       <div class="footer-contact">
@@ -379,5 +352,3 @@
   <script src="js/main.js"></script>
 </body>
 </html>
-
-
