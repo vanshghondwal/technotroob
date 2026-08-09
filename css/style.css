@@ -295,6 +295,7 @@ footer {
 
 .footer-brand h3::before {
   content: "";
+  display: inline-block;
   width: 10px;
   height: 10px;
   background-color: var(--accent-secondary);
